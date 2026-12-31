@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 16px;
+  background: #f4f6f8;
+}
+.container {
+  max-width: 480px;
+  margin: auto;
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+}
+.roles {
+  display: flex;
+  gap: 8px;
+}
+button, input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  box-sizing: border-box;
+}
